@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Elroy Toinette</title>
+<meta name="claude:search" content="Portfolio personnel sombre d'un étudiant en BUT Réseaux et Télécommunications qui vise la cybersécurité. Grand nom en lettres condensées sur un fond quadrillé façon plan, puis présentation, projets et SAÉ avec preuves, frise du parcours, compétences et contact. Style éditorial avec accent orange.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Plan : fond quadrillé façon plan réseau, une seule famille sans + son italique à empattements pour les mots clés, une colonne large ; orange repris des fiches SAÉ */
+:root{--bg:#0d1014;--bg2:#141920;--ink:#eef0f2;--soft:#8a939c;--rule:#232a33;--accent:#f0883e;--grid:rgba(255,255,255,.035);--display:"Instrument Sans",Arial,sans-serif;--body:"Instrument Sans",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px}
+a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}a:hover{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{text-wrap:balance;margin:0}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:.8rem;color:var(--soft);letter-spacing:.02em}.vide{color:var(--soft);font-style:italic}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.spot{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),rgba(240,136,62,.07),transparent 70%)}
+.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);background:rgba(13,16,20,.75);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+.logo{font:600 1.3rem var(--display);text-decoration:none;letter-spacing:-.03em}.logo b{font:italic 400 1.15em var(--serif);color:var(--accent)}
+.top nav{display:flex;gap:22px;font:500 .8rem var(--mono)}.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover,.top nav a.on{color:var(--ink)}
+@media (max-width:640px){.top nav{display:none}}
+main,footer{position:relative;z-index:1}
+</style>
+<div class="spot"></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#haut">E<b>T</b></a>
+  <nav><a href="#moi">moi</a><a href="#projets">projets</a><a href="#parcours">parcours</a><a href="#competences">compétences</a><a href="#contact">contact</a></nav>
+</div></header>
+
+<main>
+<style>
+.hero{padding:88px 0 72px}
+.hero .mono{display:flex;gap:10px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(240,136,62,.18)}
+.name{font:600 clamp(4rem,13vw,10rem)/.9 var(--display);letter-spacing:-.045em;margin:22px 0 34px}
+.name span{display:block}.name .out{font:400 italic 1.08em/.9 var(--serif);letter-spacing:-.02em;color:var(--accent)}
+.hero-bas{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
+.hero-bas p{font-size:1.3rem;line-height:1.45;margin:0;max-width:30ch}.hero-bas p em{font:italic 1.15em var(--serif);color:var(--accent)}
+.facts{font:.82rem/2 var(--mono);color:var(--soft);border-left:1px solid var(--rule);padding-left:20px}.facts b{color:var(--ink);font-weight:500}
+@media (max-width:720px){.hero-bas{grid-template-columns:1fr;gap:24px}}
+</style>
+<section class="hero wrap" id="haut">
+  <div class="mono"><span class="dot"></span>BUT Réseaux &amp; Télécoms · IUT de la Réunion</div>
+  <h1 class="name"><span data-scramble>Elroy</span><span class="out" data-scramble>Toinette</span></h1>
+  <div class="hero-bas">
+    <p>Je configure des réseaux et des équipements Cisco, et j'étudie leurs failles pour mieux les <em>sécuriser</em>.</p>
+    <div class="facts">
+      <div>objectif &nbsp;<b>cybersécurité</b></div>
+      <div>année &nbsp;&nbsp;&nbsp;<b>BUT 1 · 2026-2027</b></div>
+      <div>position <b>21°S 55°E · La Réunion</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:72px 0;border-top:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:36px}
+.sec-head h2{font:600 clamp(2.2rem,5vw,3.2rem)/1 var(--display);letter-spacing:-.03em}.sec-head h2 em{font:italic 400 1.1em var(--serif);color:var(--accent)}
+.sec-head .mono{color:var(--accent)}
+.moi{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.moi p{margin:0 0 1em;max-width:60ch}.moi .intro{font-size:1.7rem;line-height:1.3;font-weight:500;letter-spacing:-.02em}.moi .intro em{font:italic 1.12em var(--serif);color:var(--accent)}
+.bref{background:var(--bg2);border:1px solid var(--rule);padding:22px 24px;align-self:start}
+.bref h3{font:500 .78rem var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+.bref ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.95rem}.bref li::before{content:"→ ";color:var(--accent)}
+@media (max-width:720px){.moi{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec wrap" id="moi">
+  <div class="sec-head"><span class="mono">01</span><h2>Moi</h2></div>
+  <div class="moi">
+    <div>
+      <p class="intro">Je veux travailler dans la <em>cybersécurité</em>. Le BUT Réseaux &amp; Télécommunications est ma première étape.</p>
+      <p>J'ai commencé par réparer des ordinateurs. À chaque panne, je voulais comprendre ce qui se passait à l'intérieur. Aujourd'hui, je fais la même chose avec les réseaux : je les configure, j'observe ce qui y circule avec Wireshark, et je regarde comment on peut les attaquer.</p>
+      <p>Bac général obtenu en 2026, mention assez bien. Depuis septembre, je suis en 1<sup>re</sup> année de BUT R&amp;T à l'IUT de la Réunion.</p>
+    </div>
+    <aside class="bref"><h3>En bref</h3><ul>
+      <li>Bac général 2026, mention assez bien</li>
+      <li>BUT R&amp;T, 1<sup>re</sup> année</li>
+      <li>Objectif : cybersécurité</li>
+      <li>Vise une école d'ingénieur après le BUT</li>
+      <li>Basé à La Réunion</li>
+    </ul></aside>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:110px 1fr;gap:28px;padding:34px 0;border-top:1px solid var(--rule)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj .num{font:italic 400 3.6rem/1 var(--serif);color:var(--rule);transition:color .25s}
+.proj:hover .num{color:var(--accent)}
+.proj .code{font:500 .78rem var(--mono);color:var(--accent);margin-bottom:6px}
+.proj h3{font:600 1.75rem/1.15 var(--display);letter-spacing:-.025em;margin-bottom:12px}
+.proj p{margin:0 0 .8em;max-width:64ch}.proj p b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px 14px;font:.78rem var(--mono);color:var(--soft);margin-top:14px}.tags span+span::before{content:"·";color:var(--accent);margin-right:14px}
+.preuves{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.preuves a{display:block;overflow:hidden;border:1px solid var(--rule)}
+.preuves img{width:100%;display:block;transition:transform .35s}.preuves a:hover img{transform:scale(1.04)}
+.retiens{border-left:2px solid var(--accent);padding:4px 0 4px 20px;margin:18px 0}
+.retiens h4{font:500 .78rem var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin:14px 0 8px}.retiens h4:first-child{margin-top:0}
+.preuves.trois{grid-template-columns:2fr 1fr 1fr}.preuves.trois img{height:100%;object-fit:cover}
+.semestre{font:500 .8rem var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.12em;margin:8px 0 28px}
+@media (max-width:640px){.preuves.trois{grid-template-columns:1fr 1fr}.preuves.trois a:first-child{grid-column:1/-1}.proj{grid-template-columns:1fr;gap:6px}.proj .num{font-size:2.2rem}.preuves{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="projets">
+  <div class="sec-head"><span class="mono">02</span><h2>Mes <em>projets</em></h2></div>
+  <div class="semestre">Semestre 1</div>
+
+  <article class="proj"><div class="num">01</div><div>
+    <div class="code">SAÉ 1.01 · cybersécurité</div>
+    <h3>Catalogue de vulnérabilités</h3>
+    <p>Travail de groupe sur l'hygiène informatique. Nous avons réalisé un catalogue de fiches destinées à sensibiliser le grand public aux attaques informatiques. J'ai rédigé deux fiches :</p>
+    <p><b>L'usurpation ARP.</b> Sur un Wi-Fi public, un attaquant se fait passer pour la box et intercepte tous les échanges. Je connaissais bien cette attaque : je l'avais réalisée moi-même en TP de R1.02, d'abord avec arpspoof, puis avec mon propre script Python (Scapy).</p>
+    <p><b>La bombe logique.</b> Un programme dissimulé qui se déclenche à une condition précise (une date, la suppression d'un compte) pour effacer ou bloquer des données.</p>
+    <p>Chaque fiche présente une mise en situation, le mécanisme de l'attaque, les bonnes pratiques, la conduite à tenir en cas d'incident et l'évaluation de la gravité selon les critères de confidentialité, d'intégrité et de disponibilité.</p>
+    <div class="preuves">
+      <a href="img/sae101-arp.jpg"><img src="img/sae101-arp.jpg" alt="Fiche sur l'usurpation ARP"></a>
+      <a href="img/sae101-bombe.jpg"><img src="img/sae101-bombe.jpg" alt="Fiche sur la bombe logique"></a>
+    </div>
+    <div class="tags"><span>sécurité</span><span>ARP</span><span>sensibilisation</span></div>
+  </div></article>
+
+  <article class="proj"><div class="num">02</div><div>
+    <div class="code">SAÉ 1.02 · réseau</div>
+    <h3>Réseau temporaire pour un salon</h3>
+    <p>Configuration d'une Raspberry Pi (Pi OS, DHCP, SSH), puis déploiement d'outils de supervision pour le réseau du projet.</p>
+    <p class="vide">Ce que j'en retiens, et un lien vers le compte rendu.</p>
+    <div class="tags"><span>Raspberry Pi</span><span>SSH</span><span>nmap</span><span>SNMP</span><span>Checkmk</span><span>ntopng</span></div>
+  </div></article>
+
+  <article class="proj"><div class="num">03</div><div>
+    <div class="code">SAÉ 1.03 · transmission</div>
+    <h3>Mesurer le Wi-Fi et tester des câbles</h3>
+    <p>Deux TP sur les supports de transmission. D'abord le Wi-Fi : relever les réseaux de l'IUT, comparer les bandes 2,4 et 5&nbsp;GHz, et estimer la couverture entre deux points. Ensuite le cuivre : tester quatre câbles en paires torsadées avec un Fluke LinkIQ, en groupe de trois.</p>
+    <div class="retiens">
+      <h4>Ce que j'en retiens</h4>
+      <p><b>Un « ÉCHEC » à l'écran ne veut pas dire « câble cassé ».</b> Un des câbles était refusé par le testeur. En regardant le schéma de câblage, on a vu que ce n'était pas une coupure : c'était un câble croisé, alors que l'appareil attendait un câble droit. Avant de conclure, je lis maintenant le détail de la mesure.</p>
+      <p><b>Le Wi-Fi ne se calcule pas avec une règle de trois.</b> J'avais estimé le signal en un point à −81,8&nbsp;dBm en partant de la distance. J'ai mesuré −74&nbsp;dBm. Les obstacles et les réflexions pèsent plus que la distance seule.</p>
+      <p><b>Le bon outil de lecture compte.</b> En milliwatts, deux canaux sur trois étaient collés à zéro sur mon graphique. En dBm, les écarts devenaient lisibles.</p>
+      <h4>Limites</h4>
+      <p>Ma méthode pour estimer la couverture case par case reste très simple : elle ne tient compte ni des murs ni de la distance réelle. Pour un vrai déploiement, il faudrait plus de points de mesure.</p>
+    </div>
+    <div class="preuves trois">
+      <a href="img/sae103-wifi.jpg"><img src="img/sae103-wifi.jpg" alt="Spectre Wi-Fi 2,4 GHz relevé avec WiFi Analyzer"></a>
+      <a href="img/sae103-cat6-ok.jpg"><img src="img/sae103-cat6-ok.jpg" alt="Fluke LinkIQ : câble Cat 6 correct à 10 Gbit/s"></a>
+      <a href="img/sae103-cat5e-next.jpg"><img src="img/sae103-cat5e-next.jpg" alt="Fluke LinkIQ : câble Cat 5e en échec NEXT à 10 Gbit/s"></a>
+    </div>
+    <div class="tags"><span>NetSpot</span><span>WiFi Analyzer</span><span>Fluke LinkIQ</span><span>DTX 1200</span></div>
+  </div></article>
+
+  <article class="proj"><div class="num">04</div><div>
+    <div class="code">Projet · programmation</div>
+    <h3>Bataille navale en C</h3>
+    <p>Développement d'un jeu de bataille navale en langage C, réalisé de manière progressive sur 30 heures.</p>
+    <p class="vide">Lien GitHub et capture d'une partie.</p>
+    <div class="tags"><span>C</span><span>structures</span></div>
+  </div></article>
+
+  <div class="semestre" style="margin-top:40px">Semestre 2 · à venir</div>
+</section>
+
+<style>
+.frise{position:relative;display:grid;gap:30px;padding-left:34px}
+.frise::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--rule)}
+.etape{position:relative}.etape::before{content:"";position:absolute;left:-34px;top:7px;width:13px;height:13px;border-radius:50%;border:2px solid var(--accent);background:var(--bg)}
+.etape.fait::before{background:var(--accent)}.etape.futur{opacity:.5}
+.etape.objectif{opacity:1}.etape.objectif::before{border-style:dashed}.etape.objectif h3{font:italic 400 1.6rem var(--serif);color:var(--accent);letter-spacing:0}
+.etape .mono{color:var(--accent)}.etape h3{font:600 1.35rem var(--display);letter-spacing:-.02em;margin:2px 0 4px}.etape p{margin:0;color:var(--soft)}
+</style>
+<section class="sec wrap" id="parcours">
+  <div class="sec-head"><span class="mono">03</span><h2>Parcours</h2></div>
+  <div class="frise">
+    <div class="etape fait"><div class="mono">2026</div><h3>Bac général</h3><p>Mention assez bien.</p></div>
+    <div class="etape fait"><div class="mono">2026 – 2027</div><h3>BUT R&amp;T · 1<sup>re</sup> année</h3><p>IUT de la Réunion. Réseaux, Linux, programmation en C, transmissions, cybersécurité.</p></div>
+    <div class="etape futur"><div class="mono">2027 – 2028</div><h3>BUT R&amp;T · 2<sup>e</sup> année</h3><p>Parcours, stage : à venir.</p></div>
+    <div class="etape futur"><div class="mono">2028 – 2029</div><h3>BUT R&amp;T · 3<sup>e</sup> année</h3><p>Alternance ou stage : à venir.</p></div>
+    <div class="etape futur objectif"><div class="mono">2029 →</div><h3>École d'ingénieur</h3><p>Objectif : intégrer une école d'ingénieur par passerelle après le BUT, pour me spécialiser en cybersécurité.</p></div>
+  </div>
+</section>
+
+<style>
+.comps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.comp{background:var(--bg);padding:24px}
+.comp h3{font:600 1.2rem/1.2 var(--display);letter-spacing:-.015em;margin:8px 0 14px}
+.niv{display:flex;gap:5px;margin-bottom:10px}.niv i{flex:1;height:4px;background:var(--rule)}.niv i.on{background:var(--accent)}
+.comp p{margin:0;font-size:.9rem;color:var(--soft)}
+.outils{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px}
+.outils span{font:.8rem var(--mono);border:1px solid var(--rule);padding:6px 12px;background:var(--bg2)}
+@media (max-width:760px){.comps{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="competences">
+  <div class="sec-head"><span class="mono">04</span><h2>Compétences</h2></div>
+  <div class="comps">
+    <div class="comp"><div class="mono">RT1</div><h3>Administrer les réseaux et l'Internet</h3><div class="niv"><i class="on"></i><i></i><i></i></div><p>Niveau 1 · SAÉ 1.01, 1.02</p></div>
+    <div class="comp"><div class="mono">RT2</div><h3>Connecter les entreprises et les usagers</h3><div class="niv"><i class="on"></i><i></i><i></i></div><p>Niveau 1 · SAÉ 1.03</p></div>
+    <div class="comp"><div class="mono">RT3</div><h3>Créer des outils et applications pour les R&amp;T</h3><div class="niv"><i class="on"></i><i></i><i></i></div><p>Niveau 1 · Bataille navale en C</p></div>
+  </div>
+  <div class="outils"><span>Debian</span><span>Kali Linux</span><span>Cisco IOS</span><span>Packet Tracer</span><span>Wireshark</span><span>VirtualBox</span><span>Bash</span><span>C</span><span>Python</span></div>
+</section>
+
+<style>
+.contact-big{font:600 clamp(2.4rem,7vw,5rem)/1 var(--display);letter-spacing:-.04em;margin:0 0 28px}.contact-big em{font:italic 400 1.1em var(--serif);color:var(--accent)}
+.mail{font:500 clamp(1.1rem,3vw,1.6rem) var(--mono);word-break:break-all}
+.liens{display:flex;flex-wrap:wrap;gap:28px;margin-top:28px;font:.88rem var(--mono)}
+footer{border-top:1px solid var(--rule);padding:24px 0 40px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<section class="sec wrap" id="contact">
+  <div class="sec-head"><span class="mono">05</span><h2>Contact</h2></div>
+  <p class="contact-big">Me <em>contacter</em></p>
+  <a class="mail" href="mailto:e.toinette@rt-iut.re">e.toinette@rt-iut.re</a>
+  <div class="liens"><span class="vide">GitHub : à ajouter</span><span class="vide">LinkedIn : à ajouter</span><span class="vide">CV : à ajouter</span></div>
+</section>
+</main>
+<footer><div class="wrap mono"><span>Elroy Toinette · BUT R&amp;T</span><span>Mis à jour en décembre 2026</span></div></footer>
+
+<script>
+addEventListener("pointermove",e=>{const s=document.querySelector(".spot").style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")});
+const navs=[...document.querySelectorAll(".top nav a")];
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navs.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>obs.observe(s));
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&";
+  document.querySelectorAll("[data-scramble]").forEach((el,k)=>{
+    const final=el.textContent;let f=0;const total=10+k*5;
+    const t=setInterval(()=>{f++;el.textContent=final.split("").map((c,i)=>i<(f/total)*final.length?c:chars[Math.floor(Math.random()*chars.length)]).join("");if(f>=total){el.textContent=final;clearInterval(t)}},40);
+  });
+}
+</script>
+</body>
+</html>
